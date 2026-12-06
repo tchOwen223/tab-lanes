@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 14px -apple-system, system-ui, sans-serif; width: 260px; margin: 12px; color: #1f1f1f; background: #fff; }
+  button { width: 100%; padding: 10px; font-size: 15px; border: 0; border-radius: 8px; background: #1a73e8; color: #fff; cursor: pointer; }
+  button:disabled { opacity: .6; }
+  label { display: flex; gap: 6px; align-items: flex-start; margin-top: 12px; font-size: 13px; }
+  #out { margin-top: 10px; font-size: 13px; line-height: 1.45; white-space: pre-wrap; }
+  @media (prefers-color-scheme: dark) { body { background: #202124; color: #e8eaed; } }
+</style>
+</head>
+<body>
+  <button id="go">Sort tabs</button>
+  <div id="out"></div>
+  <label><input type="checkbox" id="auto"> Fold "✅ Claude" groups into the lanes after 30 idle minutes</label>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
